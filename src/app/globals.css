@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 150 18% 96%;
+  --foreground: 165 18% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 165 18% 11%;
+  --primary: 164 54% 25%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 43 82% 54%;
+  --secondary-foreground: 34 45% 13%;
+  --muted: 150 15% 91%;
+  --muted-foreground: 158 8% 40%;
+  --accent: 202 59% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 64% 57%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 150 12% 84%;
+  --input: 150 12% 84%;
+  --ring: 164 54% 25%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 168 22% 7%;
+  --foreground: 42 38% 94%;
+  --card: 164 18% 11%;
+  --card-foreground: 42 38% 94%;
+  --primary: 158 45% 52%;
+  --primary-foreground: 164 30% 10%;
+  --secondary: 43 82% 57%;
+  --secondary-foreground: 34 45% 13%;
+  --muted: 164 15% 17%;
+  --muted-foreground: 154 10% 69%;
+  --accent: 199 68% 55%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 67% 58%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 164 13% 24%;
+  --input: 164 13% 24%;
+  --ring: 158 45% 52%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, hsl(152 22% 92%) 0, hsl(var(--background)) 220px);
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+  letter-spacing: 0;
+}
+
+.dark body {
+  background:
+    linear-gradient(180deg, hsl(168 24% 10%) 0, hsl(var(--background)) 220px);
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+.mobile-shell {
+  width: min(100%, 430px);
+  margin-inline: auto;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
